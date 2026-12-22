@@ -44,7 +44,7 @@
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
-    "@vercel/node": "^5.1.8",
+    "@vercel/node": "^42.0.1",
     "@vitest/coverage-v8": "^5.0.5",
     "tsx": "^4.0.0",
     "typescript": "^5.7.0",
